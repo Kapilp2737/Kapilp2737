@@ -113,7 +113,7 @@ My key areas of expertise include:
 
 ## 📫 Connect With Me
 
-- **LinkedIn:** linkedin.com/in/kapil-raut-089b39347
+- **LinkedIn:** https://www.linkedin.com/in/kapil-raut-089b39347/
 - **GitHub:** https://github.com/Kapilp2737/power-bi-portfolio
 - **Email:** kapilpraut1227@gmail.com
 

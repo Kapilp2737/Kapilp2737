@@ -76,7 +76,7 @@ Here are some of the projects and reporting solutions I showcase in my portfolio
 - Developed project monitoring dashboards.
 - Integrated task-related information for reporting.
 - Created visualizations to monitor task status and progress.
-- Explored automation for improving reporting workflows.
+- Explored automation for improving reporting workflows
 
 > Project screenshots, PBIX files, datasets, and detailed case studies will be added as the portfolio develops.
 

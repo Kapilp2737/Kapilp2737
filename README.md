@@ -4,12 +4,12 @@ Transforming Raw Data into Meaningful Business Insights!
 
 I'm a Power BI Developer with 3.5+ years of experience in designing, developing, and optimizing interactive dashboards, semantic models, and enterprise reporting solutions.
 
-I specialize in building scalable BI solutions using Power BI, advanced DAX, SQL, Power Query (M), and Microsoft Fabric. Passionate about data visualization, performance optimization, automation, and exploring AI-powered Business Intelligence.
+I specialize in building scalable BI solutions using Power BI, Advanced DAX, SQL, Power Query (M), and Microsoft Fabric. Passionate about data visualization, performance optimization, automation, and exploring AI-powered Business Intelligence.
 
 💡 About Me
 📊 Developing interactive dashboards and enterprise reporting solutions.
 🔄 Experienced in QlikView and Qlik Sense to Power BI migration.
-🧮 Strong expertise in Advanced DAX and DAX User-Defined Functions.
+🧮 Strong expertise in Advanced DAX and DAX User-Defined Functions (UDFs).
 🏗️ Skilled in Star Schema, Snowflake Schema, and Semantic Modeling.
 ⚡ Experienced in Power BI performance tuning and optimization.
 🔐 Implementing Row-Level Security (RLS) and Incremental Refresh.
@@ -32,11 +32,11 @@ SQL
 Power Query (M)
 ETL & Data Transformation
 🗄️ Database & Data Sources
-!Microsoft SQL Server !MySQL !Microsoft Excel
+!SQL Server !MySQL !Excel
 
-SQL Server
+Microsoft SQL Server
 MySQL
-Excel & CSV
+Microsoft Excel & CSV
 SharePoint & OneDrive
 ☁️ Microsoft Fabric & Data Modeling
 !Microsoft Fabric
@@ -60,7 +60,7 @@ Microsoft Teams Integration
 🤖 AI & Development Tools
 Power BI MCP Server
 Claude – AI-Assisted BI Development
-SSMS
+SQL Server Management Studio (SSMS)
 GitHub
 Agile / Scrum
 Requirement Gathering & UAT

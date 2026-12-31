@@ -1,6 +1,5 @@
 👋 Hi, I'm Kapil Prakash Raut
 🚀 Power BI Developer | Business Intelligence | Data Modeling | DAX | SQL
-
 Transforming Raw Data into Meaningful Business Insights!
 
 I'm a Power BI Developer with 3.5+ years of experience in designing, developing, and optimizing interactive dashboards, semantic models, and enterprise reporting solutions.
@@ -19,7 +18,6 @@ I specialize in building scalable BI solutions using Power BI, advanced DAX, SQL
 🔧 Building automated reporting solutions using Power Automate and Power Apps.
 🛠️ Tech Stack & Skills
 📊 Business Intelligence & Reporting
-
 !Power BI !QlikView !Qlik Sense
 
 Power BI Desktop & Power BI Service
@@ -27,7 +25,6 @@ Paginated Reports & Report Builder
 Interactive Dashboards & KPI Reporting
 QlikView / Qlik Sense Migration
 💻 Languages & Data Transformation
-
 !SQL !DAX
 
 DAX & DAX User-Defined Functions (UDFs)
@@ -35,7 +32,6 @@ SQL
 Power Query (M)
 ETL & Data Transformation
 🗄️ Database & Data Sources
-
 !Microsoft SQL Server !MySQL !Microsoft Excel
 
 SQL Server
@@ -43,7 +39,6 @@ MySQL
 Excel & CSV
 SharePoint & OneDrive
 ☁️ Microsoft Fabric & Data Modeling
-
 !Microsoft Fabric
 
 Fabric Lakehouse & Warehouse
@@ -71,7 +66,6 @@ Agile / Scrum
 Requirement Gathering & UAT
 📂 Featured Power BI Projects
 📈 1. Sales Performance Dashboard
-
 Tech Stack: Power BI | DAX | SQL Server | Power Query
 
 Developed interactive sales dashboards to monitor business performance.
@@ -80,7 +74,6 @@ Implemented dynamic date filters and time intelligence calculations.
 Designed drill-through, bookmarks, and interactive visualizations.
 Developed optimized semantic models for efficient reporting.
 🔄 2. QlikView / Qlik Sense to Power BI Migration
-
 Tech Stack: Power BI | DAX | Power Query | SQL Server | QlikView
 
 Migrated legacy QlikView and Qlik Sense reports into Power BI.
@@ -89,7 +82,6 @@ Recreated business logic, filters, KPIs, and reporting functionalities.
 Improved report performance through DAX and data model optimization.
 Enhanced report usability and interactive experience.
 📦 3. Inventory & Stock Analysis Dashboard
-
 Tech Stack: Power BI | SQL Server | DAX
 
 Developed inventory monitoring and stock analysis reports.
@@ -97,7 +89,6 @@ Created stock availability and movement KPIs.
 Analyzed inventory trends and product performance.
 Designed interactive dashboards for business users.
 📋 4. Project Management & Automation Dashboard
-
 Tech Stack: Power BI | Microsoft Planner | Power Automate | Power Apps | Teams
 
 Developed project monitoring and task tracking solutions.
@@ -107,7 +98,6 @@ Built a Power Apps Check-In/Check-Out application integrated with Microsoft Team
 Automated reporting notifications and workflows using Power Automate.
 📌 More project screenshots, PBIX files, datasets, and detailed case studies will be added to this portfolio.
 ☁️ Microsoft Fabric & Advanced BI
-
 Exploring modern data analytics and Microsoft ecosystem capabilities:
 
 Microsoft Fabric Lakehouse & Warehouse
@@ -124,7 +114,6 @@ AI-Assisted Power BI Development with Claude
 🏗️ TMDL & Semantic Model Development
 🔗 Power BI REST API Automation
 🎓 Education
-
 🎓 M.Sc. in Mathematics
 
 RDIK & NKD College, Badnera, Amravati | 2020–2021
@@ -134,7 +123,6 @@ RDIK & NKD College, Badnera, Amravati | 2020–2021
 Brijlal Biyani College, Amravati | 2015–2018
 
 🤝 Let's Connect!
-
 I'm always interested in connecting with BI professionals, data enthusiasts, and people working with Microsoft technologies.
 
 <p align="left">

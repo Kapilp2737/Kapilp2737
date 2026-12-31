@@ -3,23 +3,39 @@
 🚀 Power BI Developer | Business Intelligence | Data Modeling | DAX | SQL
 Transforming Raw Data into Meaningful Business Insights!
 
+
 I'm a Power BI Developer with 3.5+ years of experience in designing, developing, and optimizing interactive dashboards, semantic models, and enterprise reporting solutions.
+
 
 I specialize in building scalable BI solutions using Power BI, Advanced DAX, SQL, Power Query (M), and Microsoft Fabric. Passionate about data visualization, performance optimization, automation, and exploring AI-powered Business Intelligence.
 
+
 💡 About Me
+
 📊 Developing interactive dashboards and enterprise reporting solutions.
+
 🔄 Experienced in QlikView and Qlik Sense to Power BI migration.
+
 🧮 Strong expertise in Advanced DAX and DAX User-Defined Functions (UDFs).
+
 🏗️ Skilled in Star Schema, Snowflake Schema, and Semantic Modeling.
+
 ⚡ Experienced in Power BI performance tuning and optimization.
+
 🔐 Implementing Row-Level Security (RLS) and Incremental Refresh.
+
 ☁️ Working with Microsoft Fabric, Lakehouse, Warehouse, and Dataflow Gen2.
+
 🤖 Exploring AI-assisted BI development using Power BI MCP Server and Claude.
+
 🔧 Building automated reporting solutions using Power Automate and Power Apps.
+
 🛠️ Tech Stack & Skills
+
 📊 Business Intelligence & Reporting
-!Power BI !QlikView !Qlik Sense
+
+
+Power BI !QlikView !Qlik Sense
 
 Power BI Desktop & Power BI Service
 Paginated Reports & Report Builder

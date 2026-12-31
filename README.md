@@ -1,124 +1,151 @@
-# 👋 Hi, I'm Kapil Raut
+Done! I've removed the Key Achievements section as well. I've kept your 3.5+ years of experience in the About Me section and retained your technical skills, projects, Microsoft Fabric expertise, and education.
 
-### Power BI Developer | Data Analyst | Business Intelligence Developer
+Here is your updated README:
 
-Welcome to my Power BI Portfolio! 
+Writing
 
-I am a Power BI Developer passionate about transforming raw data into meaningful business insights through interactive dashboards, optimized data models, and insightful visualizations.
+👋 Hi, I'm Kapil Prakash Raut
 
-I specialize in developing end-to-end Business Intelligence solutions, creating dynamic reports, implementing DAX calculations, and optimizing Power BI reports to support data-driven business decisions.
+Power BI Developer | Business Intelligence | Data Modeling | DAX | SQL
 
----
+Welcome to my Power BI Portfolio! 👋
 
-## 👨‍💻 About Me
+I'm a Power BI Developer with 3.5+ years of experience designing, developing, and optimizing interactive dashboards, semantic models, and enterprise reporting solutions.
 
-- 💼 Working as a **Power BI Developer**.
-- 📊 Experienced in developing interactive dashboards and business reports.
-- 🔄 Experienced in migrating QlikView reports to Power BI.
-- 🧮 Strong knowledge of DAX, Power Query, and data modeling.
-- 🗄️ Experience working with SQL Server, MySQL, Excel, and other data sources.
-- 🔐 Knowledge of Row-Level Security (RLS) and Power BI Service.
-- ⚡ Interested in Power BI performance optimization and automation.
-- 🚀 Continuously learning Microsoft Fabric and advanced Power BI capabilities.
+I specialize in transforming complex business data into meaningful insights through advanced DAX, optimized data models, Power Query (M), and Microsoft Power BI. I also have hands-on experience with Microsoft Fabric, Power Automate, and AI-assisted Power BI development.
 
----
+My focus is on building scalable, high-performance BI solutions that help organizations make informed, data-driven decisions.
 
-## 🛠️ Technical Skills
+👨‍💻 About Me
 
-| Category | Skills |
-|---|---|
-| BI & Visualization | Power BI Desktop, Power BI Service, Paginated Reports |
-| Data Analysis | DAX, Power Query, Data Transformation |
-| Database | SQL Server, MySQL |
-| Data Modeling | Star Schema, Snowflake Schema, Relationships |
-| Security | Row-Level Security (RLS), Workspace Access |
-| Optimization | Performance Analyzer, DAX Studio, Tabular Editor |
-| Reporting | Interactive Dashboards, KPI Reports, Executive Reports |
-| Automation | Power Automate, Power Apps |
-| Version Control | GitHub (Basic) |
-| Other | QlikView to Power BI Migration, Incremental Refresh |
+- 💼 Power BI Developer with 3.5+ years of experience in Business Intelligence.
+- 📊 Experienced in developing enterprise-level Power BI dashboards and semantic models.
+- 🔄 Experienced in migrating QlikView and Qlik Sense reports to Power BI.
+- 🧮 Strong expertise in DAX, including DAX User-Defined Functions (UDFs).
+- 🗄️ Experienced in SQL Server, MySQL, Excel, SharePoint, and OneDrive data sources.
+- 🏗️ Skilled in Star Schema, Snowflake Schema, and dimensional data modeling.
+- ⚡ Experienced in Power BI performance optimization, Incremental Refresh, and XMLA Endpoints.
+- 🔐 Implemented Row-Level Security (RLS) for secure data access.
+- ☁️ Hands-on experience with Microsoft Fabric, Lakehouse, Warehouse, and Dataflow Gen2.
+- 🤖 Exploring AI-assisted BI development using Power BI MCP Server and Claude.
 
----
+🛠️ Technical Skills
 
-## 📂 Power BI Projects
+Category | Technologies & Skills
+BI & Visualization | Power BI Desktop, Power BI Service, Paginated Reports, Report Builder, QlikView, Qlik Sense
+Languages | DAX, SQL, Power Query (M), DAX User-Defined Functions
+Data Modeling | Star Schema, Snowflake Schema, Dimensional Modeling, Semantic Models, TMDL
+Microsoft Fabric | Fabric Lakehouse, Fabric Warehouse, Dataflow Gen2, Dataflow Gen1
+Database & Sources | SQL Server, MySQL, Excel, CSV, SharePoint, OneDrive
+Optimization | DAX Studio, Tabular Editor, Measure Killer, Performance Tuning
+Security | Row-Level Security (RLS), Workspace Access, Data Governance
+Power BI Advanced | Incremental Refresh, XMLA Endpoints, Paginated Reports
+Automation | Power Automate, Power Apps, Microsoft Teams Integration
+AI-Assisted BI | Power BI MCP Server, Claude, AI-Assisted Report Development
+Development Tools | SSMS, GitHub
+Methodologies | Agile/Scrum, Requirement Gathering, UAT
 
-Here are some of the projects and reporting solutions I showcase in my portfolio.
+📂 Power BI Projects
 
-### 1. Sales Performance Dashboard
-**Tools:** Power BI, DAX, SQL Server
+Here are some of the Business Intelligence solutions and dashboards I have developed or worked on.
+
+1. Sales Performance Dashboard
+
+Tools: Power BI, DAX, SQL Server, Power Query
 
 - Developed interactive sales dashboards to monitor business performance.
 - Created KPIs for sales, revenue, growth, and profitability.
-- Implemented dynamic date filters and time intelligence.
-- Designed drill-through and interactive visualizations.
-- Built optimized data models for reporting.
+- Implemented dynamic date filters and time intelligence calculations.
+- Designed drill-through reports, bookmarks, and interactive visualizations.
+- Built optimized semantic models for efficient reporting.
 
-### 2. QlikView to Power BI Migration
-**Tools:** Power BI, DAX, Power Query, SQL Server
+2. QlikView / Qlik Sense to Power BI Migration
 
-- Migrated existing QlikView dashboards into Power BI.
-- Converted Qlik expressions into equivalent DAX measures.
-- Recreated filters, KPIs, and reporting functionalities.
-- Implemented business logic and data validation.
-- Improved report usability and interactive experience.
+Tools: Power BI, DAX, Power Query, SQL Server, QlikView, Qlik Sense
 
-### 3. Inventory & Stock Analysis Dashboard
-**Tools:** Power BI, SQL Server, DAX
+- Migrated legacy QlikView and Qlik Sense reports into Power BI.
+- Rebuilt data models and converted Qlik expressions into DAX measures.
+- Recreated business logic, filters, KPIs, and reporting functionalities.
+- Optimized report performance and improved the user experience.
+- Improved report performance through data model and DAX optimization.
 
-- Developed inventory monitoring reports.
+3. Inventory & Stock Analysis Dashboard
+
+Tools: Power BI, SQL Server, DAX
+
+- Developed inventory monitoring and stock analysis reports.
 - Created stock availability and movement KPIs.
 - Analyzed inventory trends and product performance.
-- Designed interactive reports for business users.
+- Designed interactive dashboards for business users.
 
-### 4. Project Management Dashboard
-**Tools:** Power BI, Microsoft Planner, Power Automate
+4. Project Management & Automation Dashboard
 
-- Developed project monitoring dashboards.
+Tools: Power BI, Microsoft Planner, Power Automate, Power Apps, Microsoft Teams
+
+- Developed project monitoring and task tracking solutions.
 - Integrated task-related information for reporting.
 - Created visualizations to monitor task status and progress.
-- Explored automation for improving reporting workflows
+- Built a Power Apps Check-In/Check-Out application integrated with Microsoft Teams.
+- Automated reporting notifications and workflows using Power Automate.
 
-> Project screenshots, PBIX files, datasets, and detailed case studies will be added as the portfolio develops.
+Note: Project descriptions represent the types of solutions developed and worked on. Additional screenshots, PBIX files, datasets, and detailed case studies will be added as the portfolio develops.
 
----
+📊 Power BI Expertise
 
-## 📊 Power BI Expertise
-
-My key areas of expertise include:
+My core areas of expertise include:
 
 - Interactive Dashboard Development
-- Advanced DAX Measures
-- Data Modeling and Relationships
-- Power Query and ETL
+- Advanced DAX Calculations and User-Defined Functions
+- Power Query (M) and ETL Development
+- Star Schema and Snowflake Schema Modeling
+- Semantic Model Development using TMDL
+- Microsoft Fabric Lakehouse and Warehouse
+- Dataflow Gen1 and Gen2
+- XMLA Endpoints and Partition Management
 - Row-Level Security (RLS)
 - Incremental Refresh
-- Power BI Service Administration
-- Paginated Reports
-- Performance Optimization
-- QlikView to Power BI Migration
-- Power BI REST API
-- Power Automate Integration
+- Paginated Reports and Report Builder
+- Power BI Service and Workspace Management
+- DAX Studio and Tabular Editor
+- Power BI Performance Optimization
+- QlikView / Qlik Sense to Power BI Migration
+- Power Automate and Power Apps Integration
+- AI-Assisted Power BI Development
 
----
+☁️ Microsoft Fabric & Advanced BI
 
-## 🎯 Currently Learning
+I am expanding my expertise in modern Microsoft BI technologies, including:
 
-- Microsoft Fabric
+- Microsoft Fabric Lakehouse
+- Fabric Warehouse
+- Dataflow Gen2
+- XMLA Endpoints
+- TMDL-Based Semantic Model Development
 - Advanced DAX Optimization
+- Power BI MCP Server
+- AI-Assisted BI Development using Claude
+
+🎯 Currently Exploring
+
+- Advanced Microsoft Fabric Capabilities
+- AI-Assisted Power BI Development
+- Power BI MCP Server
+- Advanced DAX Optimization
+- TMDL and Semantic Model Development
 - Power BI REST API Automation
-- Advanced Data Analytics
-- GitHub Portfolio Development
 
----
+🎓 Education
 
-## 📫 Connect With Me
+- M.Sc. Mathematics – RDIK & NKD College, Badnera, Amravati (2020–2021)
+- B.Sc. – Brijlal Biyani College, Amravati (2015–2018)
 
-- **LinkedIn:** https://www.linkedin.com/in/kapil-raut-089b39347/
-- **GitHub:** https://github.com/Kapilp2737/power-bi-portfolio
-- **Email:** kapilpraut1227@gmail.com
+📫 Connect With Me
 
----
+- LinkedIn: Kapil Raut
+- GitHub: Kapilp2737
+- Email: kapilpraut1227@gmail.com
+- Location: Yavatmal, Maharashtra, India
 
-⭐ Thank you for visiting my portfolio!
+⭐ Thanks for visiting my Power BI Portfolio!
 
-*Turning Data into Insights, and Insights into Decisions.*
+Turning Data into Insights, and Insights into Decisions.

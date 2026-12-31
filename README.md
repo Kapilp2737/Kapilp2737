@@ -194,12 +194,12 @@ Brijlal Biyani College, Amravati | 2015–2018
 ## 📊 GitHub Statistics
 
 <p align="center">
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Kapilp2737&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kapilp2737&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
 </p>
 
 <p align="center">
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=tokyonight&hide_border=true"/>
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Kapilp2737&theme=tokyonight&hide_border=true"/>
 </p>
 
 ---
@@ -209,13 +209,13 @@ Brijlal Biyani College, Amravati | 2015–2018
 I'm always interested in connecting with BI professionals, data enthusiasts, and people working with Microsoft technologies.
 
 <p>
-<a href="YOUR_LINKEDIN_URL">
+<a href="linkedin.com/in/kapil-raut-089b39347">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="YOUR_GITHUB_URL">
+<a href="[https://github.com/Kapilp2737](https://github.com/Kapilp2737)">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:kapilpraut1227@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
